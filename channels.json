@@ -12,15 +12,5 @@
     "group": "News"
   },
   {
-    "name": "Jamuna TV",
-    "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1735560213832.png",
-    "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1701/output/index.m3u8",
-    "group": "News"
-  },
-  {
-    "name": "ESPN",
-    "logo": "http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_dark_360w_270h.png",
-    "url": "http://41.205.93.154/ESPN/index.m3u8",
-    "group": "Sports"
-  }
+  
 ]
