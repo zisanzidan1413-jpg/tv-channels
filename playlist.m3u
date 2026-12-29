@@ -280,7 +280,7 @@ https://tvsen1.aynaott.com/bB3A5dyq/index.m3u8
 # 🧒 কিডস (Kids)
 # ============================================
 
-#EXTINF:-1,tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9M_Bbyy6lTPTkq-v0U8LjVLF0SEO2mH2L5_SJDSyEvw&s=10" group-title="𝐊𝐢𝐝𝐬",ZB CARTOON
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9M_Bbyy6lTPTkq-v0U8LjVLF0SEO2mH2L5_SJDSyEvw&s=10" group-title="𝐊𝐢𝐝𝐬",ZB CARTOON
 https://server.zillarbarta.com/zbcatun/video.m3u8
 
 #EXTINF:-1 tvg-id="019de785-3a1e-7c94-91e5-6bwer55d5ab6b" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_92666995d4995d2bb46b92598d2b3e48_playmist_disney_channel_400x400.jpg" group-title="𝐊𝐢𝐝𝐬",Disney Channel
