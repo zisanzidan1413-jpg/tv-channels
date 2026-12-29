@@ -145,7 +145,7 @@ https://iptvbd.live/metv1080/1080.m3u8
 http://alvetv.com/moviebanglatv/8080/index.m3u8
 
 #EXTINF:-1 tvg-id="019de785-3959-77e1-84fb-723fe5548b8a" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_d6c5ece652161d2d88ed547f00343687_playmist_rtv_400x400.jpg" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",R TV
-https://tvsen6.aynaott.com/rtv/index.m3u8
+https://tvsen5.aynaott.com/ba47dHpDk3Ses/index.m3u8
 
 #EXTINF:-1 tvg-id="019de785-396c-7f21-9261-2bd1e5230130" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_b6f2363fef23e117f9a13b7c185ce26c_playmist_satv.png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",SA TV
 https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8
@@ -280,7 +280,10 @@ https://tvsen1.aynaott.com/bB3A5dyq/index.m3u8
 # 🧒 কিডস (Kids)
 # ============================================
 
-#EXTINF:-1 tvg-id="019de785-3a1e-7c94-91e5-6b6755d5ab6b" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_92666995d4995d2bb46b92598d2b3e48_playmist_disney_channel_400x400.jpg" group-title="𝐊𝐢𝐝𝐬",Disney Channel
+#EXTINF:-1,tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9M_Bbyy6lTPTkq-v0U8LjVLF0SEO2mH2L5_SJDSyEvw&s=10" group-title="𝐊𝐢𝐝𝐬",ZB CARTOON
+https://server.zillarbarta.com/zbcatun/video.m3u8
+
+#EXTINF:-1 tvg-id="019de785-3a1e-7c94-91e5-6bwer55d5ab6b" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_92666995d4995d2bb46b92598d2b3e48_playmist_disney_channel_400x400.jpg" group-title="𝐊𝐢𝐝𝐬",Disney Channel
 https://tvsen7.aynaott.com/disney/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqJo2dC_IRQFOmP3joiIK1vZqgKGYx1JcVI-AMF05wRg&s=10" group-title="𝐊𝐢𝐝𝐬",Nickelodeon
@@ -309,6 +312,9 @@ https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="019de785-3a26-7aa1-b461-6ac35c734b7e" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-16/images_ea86bedcc4f35a5855683f064d311b67_playmist_teen_nick_400x400.jpg" group-title="𝐊𝐢𝐝𝐬",Teen Nick
 https://tvsen7.aynaott.com/teennick/index.m3u8
+
+#EXTINF:-1 group-title="𝐊𝐢𝐝𝐬"tvg-logo="https://i.postimg.cc/k4mDbyJR/20240823_021424.png",Cartoon Network +
+https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/kGj5L3xW/20240823_021535.png" group-title="𝐊𝐢𝐝𝐬",Hungama
 https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
